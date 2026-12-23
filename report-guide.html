@@ -185,12 +185,26 @@ th{background:#f0f4f8;font-weight:700}
   </div>
 </div></section>
 
+<!-- 8 提交界面 -->
+<section class="slide"><div class="inner fill">
+  <div class="sec-label">提交界面</div>
+  <header><h2>WPS 文件收集 · 提交界面</h2></header>
+  <div style="text-align:center;margin:4px 0">
+    <img src="wps-collect.png" style="max-height:48vh;max-width:92%;border:1px solid var(--line);border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,.08)" alt="WPS 文件收集提交界面">
+  </div>
+  <div class="card">
+    <h3>📤 提交内容与填写字段</h3>
+    <li><b>提交文件（4 种）</b>：项目总结报告.pdf ｜ 个人汇报报告PPT.pptx ｜ 个人汇报视频.mp4 ｜ 个人汇报材料.zip</li>
+    <li><b>填写字段</b>：组号、姓名、验收提交物名称</li>
+  </div>
+</div></section>
+
 </div>
 
 <!-- 导航 + 目录 -->
 <div class="nav">
   <button class="toc-btn" onclick="document.getElementById('toc').classList.add('open');this.blur()">☰</button>
-  <span class="pageno" id="pageno">1 / 7</span>
+  <span class="pageno" id="pageno">1 / 8</span>
   <button onclick="go(-1);this.blur()">‹</button>
   <button onclick="go(1);this.blur()">›</button>
   <button onclick="toggleFS();this.blur()" title="全屏">⛶</button>
@@ -207,11 +221,12 @@ th{background:#f0f4f8;font-weight:700}
     <a href="#" onclick="jump(4);return false">总结内容④团队与分工</a>
     <a href="#" onclick="jump(5);return false">个人验收+提交物</a>
     <a href="#" onclick="jump(6);return false">提交方式与截止时间</a>
+    <a href="#" onclick="jump(7);return false">提交界面（WPS 收集）</a>
   </div>
 </div>
 
 <script>
-let cur=0,total=7;
+let cur=0,total=8;
 const slides=document.querySelectorAll('.slide');
 function show(){for(let i=0;i<slides.length;i++)slides[i].classList.toggle('active',i===cur);document.getElementById('pageno').textContent=(cur+1)+' / '+total;}
 function go(d){cur=Math.max(0,Math.min(total-1,cur+d));show();}
